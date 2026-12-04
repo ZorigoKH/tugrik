@@ -16,30 +16,30 @@
   },
   "bom_usdmnt_daily": {
    "first": "2001-01-02",
-   "last_changed": "2026-11-20",
-   "last_obs": "2026-11-22",
-   "rows": 8558,
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-12-03",
+   "rows": 8569,
    "source": "bom"
   },
   "bom_usdmnt_monthly_avg": {
    "first": "1993-01",
-   "last_changed": "2026-11-03",
-   "last_obs": "2026-10",
-   "rows": 406,
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
+   "rows": 407,
    "source": "bom"
   },
   "fred_cnyusd_monthly_avg": {
    "first": "1981-01",
-   "last_changed": "2026-11-03",
-   "last_obs": "2026-10",
-   "rows": 550,
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
+   "rows": 551,
    "source": "fred"
   },
   "fred_usd_broad_index": {
    "first": "2006-01",
-   "last_changed": "2026-11-03",
-   "last_obs": "2026-10",
-   "rows": 250,
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
+   "rows": 251,
    "source": "fred"
   },
   "imf_cnyusd_monthly_avg": {
@@ -282,44 +282,44 @@
   },
   "pinksheet_brent": {
    "first": "1960-01",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 802,
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
+   "rows": 803,
    "source": "pinksheet"
   },
   "pinksheet_coal_australian": {
    "first": "1970-01",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 682,
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
+   "rows": 683,
    "source": "pinksheet"
   },
   "pinksheet_copper": {
    "first": "1960-01",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 802,
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
+   "rows": 803,
    "source": "pinksheet"
   },
   "pinksheet_gold": {
    "first": "1960-01",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 802,
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
+   "rows": 803,
    "source": "pinksheet"
   },
   "pinksheet_iron_ore": {
    "first": "1960-01",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 802,
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
+   "rows": 803,
    "source": "pinksheet"
   },
   "pinksheet_zinc": {
    "first": "1960-01",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 802,
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
+   "rows": 803,
    "source": "pinksheet"
   },
   "wdi_china_gdp_growth": {
@@ -355,28 +355,28 @@
   "bom": {
    "error": null,
    "info": {},
-   "last_changed": "2026-11-20",
-   "last_obs": "2026-11-22",
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-12-03",
    "revisions": 0,
    "status": "ok"
   },
   "fred": {
    "error": null,
    "info": {},
-   "last_changed": "2026-11-03",
-   "last_obs": "2026-10",
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
    "revisions": 0,
    "status": "ok"
   },
   "imf_datamapper": {
-   "error": "fetch failed: FetchError: GET https://www.imf.org/external/datamapper/api/v2/NGDP_RPCH/MNG: HTTP 404",
+   "error": null,
    "info": {
     "weo_vintage": "October 2026"
    },
    "last_changed": "2026-10-20",
    "last_obs": "2031",
    "revisions": 25,
-   "status": "stale"
+   "status": "ok"
   },
   "imf_sdmx": {
    "error": null,
@@ -397,11 +397,11 @@
   "pinksheet": {
    "error": null,
    "info": {
-    "updated_on": "2026-11-03",
+    "updated_on": "2026-12-02",
     "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
    },
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
    "revisions": 0,
    "status": "ok"
   },

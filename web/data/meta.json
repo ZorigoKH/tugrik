@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-11-20",
+ "generated_at": "2026-12-04",
  "reference": [
   {
-   "current": -0.227306,
+   "current": -0.227275,
    "id": "copper_h12",
    "label": "copper, 12-month sum, 2001 to now",
    "page": "copper",
    "reference": -0.226
   },
   {
-   "current": 0.059163,
+   "current": 0.059156,
    "id": "copper_h12_se",
    "label": "its standard error",
    "page": "copper",
    "reference": 0.059
   },
   {
-   "current": -0.023125,
+   "current": -0.027019,
    "id": "copper_h3_post2017",
    "label": "copper, months 0-3, 2017 to now",
    "page": "copper",
@@ -78,8 +78,8 @@
  "sources": [
   {
    "id": "bom",
-   "last_changed": "2026-11-20",
-   "last_obs": "2026-11-22",
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-12-03",
    "status": "ok"
   },
   {
@@ -90,8 +90,8 @@
   },
   {
    "id": "pinksheet",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
    "status": "ok"
   },
   {
@@ -104,7 +104,7 @@
    "id": "imf_datamapper",
    "last_changed": "2026-10-20",
    "last_obs": "2031",
-   "status": "stale"
+   "status": "ok"
   },
   {
    "id": "wdi",
@@ -114,18 +114,16 @@
   },
   {
    "id": "fred",
-   "last_changed": "2026-11-03",
-   "last_obs": "2026-10",
+   "last_changed": "2026-12-04",
+   "last_obs": "2026-11",
    "status": "ok"
   }
  ],
- "stale": [
-  "imf_datamapper"
- ],
+ "stale": [],
  "through": {
-  "commodities": "2026-10",
+  "commodities": "2026-11",
   "cpi": "2026-10",
-  "fx": "2026-10",
+  "fx": "2026-11",
   "gdp": "2025",
   "policy_rate": "2026-11-03",
   "trade": "2026-10",
