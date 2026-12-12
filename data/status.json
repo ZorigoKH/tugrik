@@ -2,9 +2,9 @@
  "series": {
   "bom_cpi_yoy": {
    "first": "2009-09",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 206,
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-11",
+   "rows": 207,
    "source": "bom"
   },
   "bom_policy_rate_decisions": {
@@ -16,9 +16,9 @@
   },
   "bom_usdmnt_daily": {
    "first": "2001-01-02",
-   "last_changed": "2026-12-04",
-   "last_obs": "2026-12-03",
-   "rows": 8569,
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-12-13",
+   "rows": 8579,
    "source": "bom"
   },
   "bom_usdmnt_monthly_avg": {
@@ -44,58 +44,58 @@
   },
   "imf_cnyusd_monthly_avg": {
    "first": "1957-01",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 838,
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-11",
+   "rows": 839,
    "source": "imf_sdmx"
   },
   "imf_cpi_mom": {
    "first": "2006-02",
-   "last_changed": "2026-11-20",
-   "last_obs": "2026-10",
-   "rows": 249,
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-11",
+   "rows": 250,
    "source": "imf_sdmx"
   },
   "imf_cpi_yoy": {
    "first": "2007-01",
-   "last_changed": "2026-11-20",
-   "last_obs": "2026-10",
-   "rows": 238,
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-11",
+   "rows": 239,
    "source": "imf_sdmx"
   },
   "imf_pcps_copper": {
    "first": "1992-01",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 418,
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-11",
+   "rows": 419,
    "source": "imf_sdmx"
   },
   "imf_pcps_gold": {
    "first": "1992-01",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 418,
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-11",
+   "rows": 419,
    "source": "imf_sdmx"
   },
   "imf_pcps_zinc": {
    "first": "1992-01",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 418,
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-11",
+   "rows": 419,
    "source": "imf_sdmx"
   },
   "imf_usdmnt_eop": {
    "first": "1990-07",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 436,
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-11",
+   "rows": 437,
    "source": "imf_sdmx"
   },
   "imf_usdmnt_monthly_avg": {
    "first": "1990-07",
-   "last_changed": "2026-11-12",
-   "last_obs": "2026-10",
-   "rows": 436,
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-11",
+   "rows": 437,
    "source": "imf_sdmx"
   },
   "imf_weo_china_gdp_growth": {
@@ -355,8 +355,8 @@
   "bom": {
    "error": null,
    "info": {},
-   "last_changed": "2026-12-04",
-   "last_obs": "2026-12-03",
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-12-13",
    "revisions": 0,
    "status": "ok"
   },
@@ -381,18 +381,18 @@
   "imf_sdmx": {
    "error": null,
    "info": {},
-   "last_changed": "2026-11-20",
-   "last_obs": "2026-10",
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-11",
    "revisions": 0,
    "status": "ok"
   },
   "nso": {
-   "error": null,
+   "error": "fetch failed: FetchError: POST https://data.1212.mn/api/v1/en/NSO/Economy%2C%20environment/Foreign%20Trade/DT_NSO_1400_003V1.px: HTTP 400",
    "info": {},
    "last_changed": "2026-11-20",
    "last_obs": "2026-10",
    "revisions": 0,
-   "status": "ok"
+   "status": "stale"
   },
   "pinksheet": {
    "error": null,

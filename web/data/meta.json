@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04",
+ "generated_at": "2026-12-12",
  "reference": [
   {
    "current": -0.227275,
@@ -16,21 +16,21 @@
    "reference": 0.059
   },
   {
-   "current": -0.027019,
+   "current": -0.02702,
    "id": "copper_h3_post2017",
    "label": "copper, months 0-3, 2017 to now",
    "page": "copper",
    "reference": -0.024
   },
   {
-   "current": 0.129806,
+   "current": 0.129762,
    "id": "passthrough_h12",
    "label": "pass-through at 12 months (B3)",
    "page": "prices",
    "reference": 0.13
   },
   {
-   "current": 0.21617,
+   "current": 0.21594,
    "id": "passthrough_long_run",
    "label": "pass-through, long run (B3)",
    "page": "prices",
@@ -78,15 +78,15 @@
  "sources": [
   {
    "id": "bom",
-   "last_changed": "2026-12-04",
-   "last_obs": "2026-12-03",
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-12-13",
    "status": "ok"
   },
   {
    "id": "nso",
    "last_changed": "2026-11-20",
    "last_obs": "2026-10",
-   "status": "ok"
+   "status": "fallback"
   },
   {
    "id": "pinksheet",
@@ -96,8 +96,8 @@
   },
   {
    "id": "imf_sdmx",
-   "last_changed": "2026-11-20",
-   "last_obs": "2026-10",
+   "last_changed": "2026-12-12",
+   "last_obs": "2026-11",
    "status": "ok"
   },
   {
@@ -119,10 +119,12 @@
    "status": "ok"
   }
  ],
- "stale": [],
+ "stale": [
+  "nso"
+ ],
  "through": {
   "commodities": "2026-11",
-  "cpi": "2026-10",
+  "cpi": "2026-11",
   "fx": "2026-11",
   "gdp": "2025",
   "policy_rate": "2026-11-03",

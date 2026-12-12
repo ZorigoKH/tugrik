@@ -14,7 +14,7 @@
     "first": "2001-01-02",
     "id": "bom_usdmnt_daily",
     "label": "MNT per US dollar, official daily rate",
-    "last": "2026-12-03",
+    "last": "2026-12-13",
     "status": "ok",
     "units": "MNT per USD"
    },
@@ -41,7 +41,7 @@
     "first": "2009-09",
     "id": "bom_cpi_yoy",
     "label": "CPI inflation as reported by the BoM, national, year on year",
-    "last": "2026-10",
+    "last": "2026-11",
     "status": "ok",
     "units": "percent"
    }
@@ -332,7 +332,7 @@
     "first": "1990-07",
     "id": "imf_usdmnt_monthly_avg",
     "label": "MNT per US dollar, monthly average (IMF)",
-    "last": "2026-10",
+    "last": "2026-11",
     "status": "ok",
     "units": "MNT per USD"
    },
@@ -341,7 +341,7 @@
     "first": "1990-07",
     "id": "imf_usdmnt_eop",
     "label": "MNT per US dollar, end of month (IMF)",
-    "last": "2026-10",
+    "last": "2026-11",
     "status": "ok",
     "units": "MNT per USD"
    },
@@ -350,7 +350,7 @@
     "first": "2007-01",
     "id": "imf_cpi_yoy",
     "label": "CPI, year on year (IMF)",
-    "last": "2026-10",
+    "last": "2026-11",
     "status": "ok",
     "units": "percent"
    },
@@ -359,7 +359,7 @@
     "first": "2006-02",
     "id": "imf_cpi_mom",
     "label": "CPI, month on month (IMF)",
-    "last": "2026-10",
+    "last": "2026-11",
     "status": "ok",
     "units": "percent"
    },
@@ -368,7 +368,7 @@
     "first": "1992-01",
     "id": "imf_pcps_copper",
     "label": "Copper (IMF PCPS)",
-    "last": "2026-10",
+    "last": "2026-11",
     "status": "ok",
     "units": "USD per tonne"
    },
@@ -377,7 +377,7 @@
     "first": "1992-01",
     "id": "imf_pcps_gold",
     "label": "Gold (IMF PCPS)",
-    "last": "2026-10",
+    "last": "2026-11",
     "status": "ok",
     "units": "USD per troy ounce"
    },
@@ -386,7 +386,7 @@
     "first": "1992-01",
     "id": "imf_pcps_zinc",
     "label": "Zinc (IMF PCPS)",
-    "last": "2026-10",
+    "last": "2026-11",
     "status": "ok",
     "units": "USD per tonne"
    },
@@ -395,7 +395,7 @@
     "first": "1957-01",
     "id": "imf_cnyusd_monthly_avg",
     "label": "CNY per US dollar, monthly average (IMF)",
-    "last": "2026-10",
+    "last": "2026-11",
     "status": "ok",
     "units": "CNY per USD"
    }
@@ -649,7 +649,7 @@
     "first": "1991-10",
     "id": "derived_cpi_mom",
     "label": "CPI, national, month on month (newest NSO base)",
-    "last": "2026-10",
+    "last": "2026-11",
     "status": "ok",
     "units": "percent"
    },
@@ -658,7 +658,7 @@
     "first": "1993-01",
     "id": "derived_cpi_yoy",
     "label": "CPI, national, year on year (newest NSO base)",
-    "last": "2026-10",
+    "last": "2026-11",
     "status": "ok",
     "units": "percent"
    },
