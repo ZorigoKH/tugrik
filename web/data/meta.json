@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12",
+ "generated_at": "2026-12-20",
  "reference": [
   {
    "current": -0.227275,
@@ -78,8 +78,8 @@
  "sources": [
   {
    "id": "bom",
-   "last_changed": "2026-12-12",
-   "last_obs": "2026-12-13",
+   "last_changed": "2026-12-20",
+   "last_obs": "2026-12-20",
    "status": "ok"
   },
   {
@@ -116,10 +116,11 @@
    "id": "fred",
    "last_changed": "2026-12-04",
    "last_obs": "2026-11",
-   "status": "ok"
+   "status": "fallback"
   }
  ],
  "stale": [
+  "fred",
   "nso"
  ],
  "through": {
@@ -127,7 +128,7 @@
   "cpi": "2026-11",
   "fx": "2026-11",
   "gdp": "2025",
-  "policy_rate": "2026-11-03",
+  "policy_rate": "2026-12-17",
   "trade": "2026-10",
   "weo_vintage": "October 2026"
  },

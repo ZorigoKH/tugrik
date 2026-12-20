@@ -210,14 +210,14 @@
   },
   {
    "change": {
-    "label": "vs Nov 2025",
+    "label": "vs Dec 2025",
     "unit": "pp",
     "value": 0.5
    },
    "detail": null,
    "id": "policy_rate",
    "label": "Policy rate",
-   "period": "2026-11-03",
+   "period": "2026-12-17",
    "source": "bom",
    "spark": {
     "dates": [

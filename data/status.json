@@ -9,16 +9,16 @@
   },
   "bom_policy_rate_decisions": {
    "first": "2007-07-09",
-   "last_changed": "2026-11-03",
-   "last_obs": "2026-11-03",
-   "rows": 63,
+   "last_changed": "2026-12-20",
+   "last_obs": "2026-12-17",
+   "rows": 64,
    "source": "bom"
   },
   "bom_usdmnt_daily": {
    "first": "2001-01-02",
-   "last_changed": "2026-12-12",
-   "last_obs": "2026-12-13",
-   "rows": 8579,
+   "last_changed": "2026-12-20",
+   "last_obs": "2026-12-20",
+   "rows": 8586,
    "source": "bom"
   },
   "bom_usdmnt_monthly_avg": {
@@ -355,18 +355,18 @@
   "bom": {
    "error": null,
    "info": {},
-   "last_changed": "2026-12-12",
-   "last_obs": "2026-12-13",
+   "last_changed": "2026-12-20",
+   "last_obs": "2026-12-20",
    "revisions": 0,
    "status": "ok"
   },
   "fred": {
-   "error": null,
+   "error": "fetch failed: FetchError: GET https://fred.stlouisfed.org/graph/fredgraph.csv?id=TWEXBGSMTH: HTTP 403",
    "info": {},
    "last_changed": "2026-12-04",
    "last_obs": "2026-11",
    "revisions": 0,
-   "status": "ok"
+   "status": "stale"
   },
   "imf_datamapper": {
    "error": null,
@@ -387,7 +387,7 @@
    "status": "ok"
   },
   "nso": {
-   "error": "fetch failed: FetchError: POST https://data.1212.mn/api/v1/en/NSO/Economy%2C%20environment/Foreign%20Trade/DT_NSO_1400_003V1.px: HTTP 400",
+   "error": "fetch failed: FetchError: POST https://data.1212.mn/api/v1/en/NSO/Economy%2C%20environment/Money%20and%20Finance/DT_NSO_0700_008V1.px: HTTP 400",
    "info": {},
    "last_changed": "2026-11-20",
    "last_obs": "2026-10",

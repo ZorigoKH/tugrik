@@ -14,7 +14,7 @@
     "first": "2001-01-02",
     "id": "bom_usdmnt_daily",
     "label": "MNT per US dollar, official daily rate",
-    "last": "2026-12-13",
+    "last": "2026-12-20",
     "status": "ok",
     "units": "MNT per USD"
    },
@@ -32,7 +32,7 @@
     "first": "2007-07-09",
     "id": "bom_policy_rate_decisions",
     "label": "Policy rate, by decision",
-    "last": "2026-11-03",
+    "last": "2026-12-17",
     "status": "ok",
     "units": "percent"
    },
